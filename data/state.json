@@ -3919,35 +3919,8 @@
    ]
   },
   "11": {
-   "fetched": "2026-11-30T00:01:31.686286+00:00",
+   "fetched": "2026-11-30T12:01:40.522037+00:00",
    "items": [
-    {
-     "id": "id1101732473311936",
-     "sportId": "11",
-     "p1": "Puerto Rico",
-     "p2": "Uruguay",
-     "start": "2026-11-30T00:10:00.000Z",
-     "sport": "Basketball",
-     "league": "World Cup Qualification, Americas"
-    },
-    {
-     "id": "id1100013273719794",
-     "sportId": "11",
-     "p1": "Golden State Warriors",
-     "p2": "LA Clippers",
-     "start": "2026-11-30T01:30:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
-    {
-     "id": "id1100013273719796",
-     "sportId": "11",
-     "p1": "Sacramento Kings",
-     "p2": "Minnesota Timberwolves",
-     "start": "2026-11-30T02:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
     {
      "id": "id1101688272644084",
      "sportId": "11",
@@ -4021,6 +3994,60 @@
      "league": "World Cup Qualification, Americas"
     },
     {
+     "id": "id1100013273719798",
+     "sportId": "11",
+     "p1": "Charlotte Hornets",
+     "p2": "Washington Wizards",
+     "start": "2026-12-01T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719800",
+     "sportId": "11",
+     "p1": "Detroit Pistons",
+     "p2": "Denver Nuggets",
+     "start": "2026-12-01T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719802",
+     "sportId": "11",
+     "p1": "Brooklyn Nets",
+     "p2": "Oklahoma City Thunder",
+     "start": "2026-12-01T00:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719804",
+     "sportId": "11",
+     "p1": "Houston Rockets",
+     "p2": "Los Angeles Lakers",
+     "start": "2026-12-01T00:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719806",
+     "sportId": "11",
+     "p1": "Dallas Mavericks",
+     "p2": "Boston Celtics",
+     "start": "2026-12-01T01:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719808",
+     "sportId": "11",
+     "p1": "Milwaukee Bucks",
+     "p2": "San Antonio Spurs",
+     "start": "2026-12-01T01:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
      "id": "id1101732473311900",
      "sportId": "11",
      "p1": "Colombia",
@@ -4028,6 +4055,24 @@
      "start": "2026-12-01T01:10:00.000Z",
      "sport": "Basketball",
      "league": "World Cup Qualification, Americas"
+    },
+    {
+     "id": "id1100013273719810",
+     "sportId": "11",
+     "p1": "Sacramento Kings",
+     "p2": "New Orleans Pelicans",
+     "start": "2026-12-01T03:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100152472016910",
+     "sportId": "11",
+     "p1": "Adelaide 36ers",
+     "p2": "SE Melbourne Phoenix",
+     "start": "2026-12-02T08:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBL"
     }
    ]
   },
@@ -4947,7 +4992,7 @@
    ]
   },
   "23": {
-   "fetched": "2026-11-30T00:01:31.686286+00:00",
+   "fetched": "2026-11-30T12:01:40.522037+00:00",
    "items": [
     {
      "id": "id2300083172764994",
@@ -4989,7 +5034,7 @@
      "id": "id2300146875360822",
      "sportId": "23",
      "p1": "Abel/Moda Brusque",
-     "p2": "Unilife Maringa",
+     "p2": "Sancor Seguros Volei Londrina",
      "start": "2026-12-01T21:30:00.000Z",
      "sport": "Volleyball",
      "league": "Superliga, Women"
@@ -5000,6 +5045,6 @@
  "alerted": {},
  "billable": {
   "2026-10": 164,
-  "2026-11": 181
+  "2026-11": 184
  }
 }
