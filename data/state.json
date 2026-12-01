@@ -4104,16 +4104,88 @@
    ]
   },
   "12": {
-   "fetched": "2026-11-29T12:01:26.692339+00:00",
+   "fetched": "2026-12-01T16:01:30.247631+00:00",
    "items": [
     {
-     "id": "id1200210077277848",
+     "id": "id1204772277268206",
      "sportId": "12",
-     "p1": "Italy",
-     "p2": "Spain",
-     "start": "2026-11-29T14:00:00.000Z",
+     "p1": "Xilas, Ioannis",
+     "p2": "R16P10",
+     "start": "2026-12-02T08:00:00.000Z",
      "sport": "Tennis",
-     "league": "Davis Cup"
+     "league": "ATP Challenger Hersonissos 5, Greece Men Singles"
+    },
+    {
+     "id": "id1204772277268228",
+     "sportId": "12",
+     "p1": "R16P15",
+     "p2": "Fomin, Sergey",
+     "start": "2026-12-02T08:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Hersonissos 5, Greece Men Singles"
+    },
+    {
+     "id": "id1200385577169076",
+     "sportId": "12",
+     "p1": "R16P9",
+     "p2": "Ursu, Vadym",
+     "start": "2026-12-02T09:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Trnava, Slovakia Men Singles"
+    },
+    {
+     "id": "id1203532677155368",
+     "sportId": "12",
+     "p1": "Jacquemot, Elsa",
+     "p2": "R16P10",
+     "start": "2026-12-02T09:30:00.000Z",
+     "sport": "Tennis",
+     "league": "WTA 125K Angers, France Women Singles"
+    },
+    {
+     "id": "id1205274877168508",
+     "sportId": "12",
+     "p1": "Sanchez Martinez, Benito",
+     "p2": "R16P16",
+     "start": "2026-12-03T08:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Chisinau Indoors, Moldova Men Singles"
+    },
+    {
+     "id": "id1205274877168512",
+     "sportId": "12",
+     "p1": "Wehnelt, Kai",
+     "p2": "de Jonge, Daniel",
+     "start": "2026-12-03T08:30:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Chisinau Indoors, Moldova Men Singles"
+    },
+    {
+     "id": "id1200385777169438",
+     "sportId": "12",
+     "p1": "Hrazdil J / Lanik T",
+     "p2": "Qf4",
+     "start": "2026-12-03T09:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Trnava, Slovakia Men Doubles"
+    },
+    {
+     "id": "id1205275477167920",
+     "sportId": "12",
+     "p1": "Hussey, Giles",
+     "p2": "Borg, Leo",
+     "start": "2026-12-03T09:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Soma Bay 2, Egypt Men Singles"
+    },
+    {
+     "id": "id1205275677168050",
+     "sportId": "12",
+     "p1": "Qf5",
+     "p2": "Hamza Reguig S / Ouakaa A",
+     "start": "2026-12-03T09:00:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Soma Bay 2, Egypt Men Doubles"
     }
    ]
   },
@@ -5298,6 +5370,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 21
+  "2026-12": 22
  }
 }
