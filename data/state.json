@@ -4473,70 +4473,25 @@
    ]
   },
   "12": {
-   "fetched": "2026-12-02T05:01:36.683137+00:00",
+   "fetched": "2026-12-04T10:18:43.427953+00:00",
    "items": [
     {
-     "id": "id1205421877407570",
+     "id": "id1205420677491786",
      "sportId": "12",
-     "p1": "Khan, Laquisa",
-     "p2": "Tsai, Valenova",
-     "start": "2026-12-02T23:00:00.000Z",
+     "p1": "Kubalova, Kristina",
+     "p2": "Butuc Cerchez, Sonia Erika",
+     "start": "2026-12-05T08:00:00.000Z",
      "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
+     "league": "UTR PTT Krakow Women 04"
     },
     {
-     "id": "id1205421877407576",
+     "id": "id1205420677491788",
      "sportId": "12",
-     "p1": "Mickoska, Sara",
-     "p2": "Liu, Vicki",
-     "start": "2026-12-02T23:00:00.000Z",
+     "p1": "Paukova, Sofia",
+     "p2": "Perhacova, Terezia",
+     "start": "2026-12-05T08:00:00.000Z",
      "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
-    },
-    {
-     "id": "id1205421877407580",
-     "sportId": "12",
-     "p1": "Dodaj, Christina",
-     "p2": "Kim, Elicia",
-     "start": "2026-12-02T23:00:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
-    },
-    {
-     "id": "id1205421877407568",
-     "sportId": "12",
-     "p1": "Adams, Jasmine",
-     "p2": "Stevens, Amy",
-     "start": "2026-12-03T00:10:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
-    },
-    {
-     "id": "id1205421877407574",
-     "sportId": "12",
-     "p1": "Simes, Ashleigh",
-     "p2": "Desai, Nikita",
-     "start": "2026-12-03T00:10:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
-    },
-    {
-     "id": "id1205426877181190",
-     "sportId": "12",
-     "p1": "Rybakina, Elena (Srl)",
-     "p2": "Keys, Madison (Srl)",
-     "start": "2026-12-03T01:00:00.000Z",
-     "sport": "Tennis",
-     "league": "SRL Fall Invitational Nagoya, JPN, Women"
-    },
-    {
-     "id": "id1205421877407582",
-     "sportId": "12",
-     "p1": "Ilitch, Zali",
-     "p2": "Dwyer, Aliyah",
-     "start": "2026-12-03T01:30:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Melbourne Women 06"
+     "league": "UTR PTT Krakow Women 04"
     }
    ]
   },
@@ -5559,6 +5514,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 76
+  "2026-12": 77
  }
 }
