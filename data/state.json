@@ -3919,206 +3919,8 @@
    ]
   },
   "11": {
-   "fetched": "2026-12-03T15:01:28.782345+00:00",
+   "fetched": "2026-12-04T04:01:24.908404+00:00",
    "items": [
-    {
-     "id": "id1101503775214448",
-     "sportId": "11",
-     "p1": "Elizur Ramla",
-     "p2": "CSU Cluj-Napoca",
-     "start": "2026-12-03T15:30:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775211654",
-     "sportId": "11",
-     "p1": "HBA-Marsky",
-     "p2": "AEL",
-     "start": "2026-12-03T16:30:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775214258",
-     "sportId": "11",
-     "p1": "Panathinaikos BC",
-     "p2": "Royal Castors Braine",
-     "start": "2026-12-03T16:30:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775211656",
-     "sportId": "11",
-     "p1": "BK Zabiny Brno",
-     "p2": "Charnay Basket Bourgogne Sud",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775214418",
-     "sportId": "11",
-     "p1": "CBK Mersin",
-     "p2": "Olympiakos Pireaus",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775214484",
-     "sportId": "11",
-     "p1": "ZKK Celje",
-     "p2": "Nyon Basket",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1100013873263218",
-     "sportId": "11",
-     "p1": "Anadolu Efes SK",
-     "p2": "Valencia Basket",
-     "start": "2026-12-03T17:30:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100022773451730",
-     "sportId": "11",
-     "p1": "Skyliners Frankfurt",
-     "p2": "Wurzburg Baskets",
-     "start": "2026-12-03T17:30:00.000Z",
-     "sport": "Basketball",
-     "league": "BBL"
-    },
-    {
-     "id": "id1101503775214524",
-     "sportId": "11",
-     "p1": "AZS Poznan",
-     "p2": "Elfic Fribourg",
-     "start": "2026-12-03T17:30:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1100013873263220",
-     "sportId": "11",
-     "p1": "Fenerbahce Istanbul",
-     "p2": "KK Crvena zvezda Belgrade",
-     "start": "2026-12-03T17:45:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100118973062908",
-     "sportId": "11",
-     "p1": "ALM Evreux Basket",
-     "p2": "Caen Basket Calvados",
-     "start": "2026-12-03T18:00:00.000Z",
-     "sport": "Basketball",
-     "league": "LNB Elite 2"
-    },
-    {
-     "id": "id1101503775214864",
-     "sportId": "11",
-     "p1": "C Chartres Basket Feminin",
-     "p2": "SCP Ruzomberok",
-     "start": "2026-12-03T18:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1100013873263222",
-     "sportId": "11",
-     "p1": "Hapoel Tel-Aviv",
-     "p2": "Olimpia Milano",
-     "start": "2026-12-03T18:45:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100013873263224",
-     "sportId": "11",
-     "p1": "Bayern Munich",
-     "p2": "Paris Basketball",
-     "start": "2026-12-03T19:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1101503775214390",
-     "sportId": "11",
-     "p1": "ZKK Brod Na Savi",
-     "p2": "Panathlitikos SF Sykeon",
-     "start": "2026-12-03T19:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1101503775214584",
-     "sportId": "11",
-     "p1": "Basket Lattes Montpellier",
-     "p2": "AZS AJP Gorzow Wielkopolski",
-     "start": "2026-12-03T19:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Eurocup, Women"
-    },
-    {
-     "id": "id1100013873263226",
-     "sportId": "11",
-     "p1": "Real Madrid",
-     "p2": "FC Barcelona",
-     "start": "2026-12-03T19:45:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100013873263234",
-     "sportId": "11",
-     "p1": "Baskonia Vitoria-Gasteiz",
-     "p2": "Maccabi Tel-Aviv",
-     "start": "2026-12-03T20:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100013873263236",
-     "sportId": "11",
-     "p1": "Virtus Bologna",
-     "p2": "KK Partizan Belgrade",
-     "start": "2026-12-03T20:00:00.000Z",
-     "sport": "Basketball",
-     "league": "Euroleague"
-    },
-    {
-     "id": "id1100013273719848",
-     "sportId": "11",
-     "p1": "Miami Heat",
-     "p2": "Washington Wizards",
-     "start": "2026-12-04T00:30:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
-    {
-     "id": "id1100013273719850",
-     "sportId": "11",
-     "p1": "Chicago Bulls",
-     "p2": "Cleveland Cavaliers",
-     "start": "2026-12-04T01:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
-    {
-     "id": "id1100013273719854",
-     "sportId": "11",
-     "p1": "Portland Trail Blazers",
-     "p2": "Utah Jazz",
-     "start": "2026-12-04T03:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
     {
      "id": "id1100152472016914",
      "sportId": "11",
@@ -4147,6 +3949,15 @@
      "league": "Euroleague"
     },
     {
+     "id": "id1100023574131794",
+     "sportId": "11",
+     "p1": "Igokea Aleksandrovac",
+     "p2": "KK Cibona",
+     "start": "2026-12-04T17:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ABA"
+    },
+    {
      "id": "id1100013873263230",
      "sportId": "11",
      "p1": "BC Zalgiris Kaunas",
@@ -4156,6 +3967,60 @@
      "league": "Euroleague"
     },
     {
+     "id": "id1100118973062906",
+     "sportId": "11",
+     "p1": "Asc Denain Voltaire Ph",
+     "p2": "Hyeres Toulon",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062910",
+     "sportId": "11",
+     "p1": "Rouen Metropole Basket",
+     "p2": "Antibes Sharks",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062912",
+     "sportId": "11",
+     "p1": "Stade Rochelais Basket",
+     "p2": "Orleans Loiret Basket",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062916",
+     "sportId": "11",
+     "p1": "Hermine Nantes Basket",
+     "p2": "Basket Le Havre",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062918",
+     "sportId": "11",
+     "p1": "Champagne Basketball",
+     "p2": "Beliers de Kemper - UJAP 1984",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1103632172319246",
+     "sportId": "11",
+     "p1": "Kortrijk Spurs ",
+     "p2": "Spirou Charleroi",
+     "start": "2026-12-04T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "BNXT League"
+    },
+    {
      "id": "id1100013873263232",
      "sportId": "11",
      "p1": "BC Olympiakos Piraeus",
@@ -4163,6 +4028,33 @@
      "start": "2026-12-04T19:15:00.000Z",
      "sport": "Basketball",
      "league": "Euroleague"
+    },
+    {
+     "id": "id1100023574131982",
+     "sportId": "11",
+     "p1": "BC Vienna",
+     "p2": "KK Studentski centar Podgorica",
+     "start": "2026-12-04T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ABA"
+    },
+    {
+     "id": "id1100118973062920",
+     "sportId": "11",
+     "p1": "Saint-Chamond",
+     "p2": "Aix Maurienne Savoie Basket",
+     "start": "2026-12-04T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118974345692",
+     "sportId": "11",
+     "p1": "JA Vichy-Clermont",
+     "p2": "Alliance Sport Alsace",
+     "start": "2026-12-04T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
     },
     {
      "id": "id1103632172319248",
@@ -4190,6 +4082,15 @@
      "start": "2026-12-04T19:45:00.000Z",
      "sport": "Basketball",
      "league": "Primera FEB"
+    },
+    {
+     "id": "id1100055673440948",
+     "sportId": "11",
+     "p1": "Geas San Sesto Giovanni",
+     "p2": "CLV Limonta Costa Masnaga",
+     "start": "2026-12-04T20:00:00.000Z",
+     "sport": "Basketball",
+     "league": "A1 Women"
     },
     {
      "id": "id1100013277258498",
@@ -4237,6 +4138,15 @@
      "league": "Super Lig"
     },
     {
+     "id": "id1100051973495558",
+     "sportId": "11",
+     "p1": "Petkim Spor Aliaga",
+     "p2": "Bahcesehir Koleji",
+     "start": "2026-12-05T12:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Super Lig"
+    },
+    {
      "id": "id1100022773451896",
      "sportId": "11",
      "p1": "Niners Chemnitz",
@@ -4244,6 +4154,15 @@
      "start": "2026-12-05T15:00:00.000Z",
      "sport": "Basketball",
      "league": "BBL"
+    },
+    {
+     "id": "id1100051973495570",
+     "sportId": "11",
+     "p1": "Merkezefendi Belediyesi Denizli Basket",
+     "p2": "Bursaspor",
+     "start": "2026-12-05T15:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Super Lig"
     },
     {
      "id": "id1100015674295778",
@@ -4289,6 +4208,15 @@
      "start": "2026-12-05T17:30:00.000Z",
      "sport": "Basketball",
      "league": "BBL"
+    },
+    {
+     "id": "id1100051973495560",
+     "sportId": "11",
+     "p1": "Tofas SK Bursa",
+     "p2": "Galatasaray SK",
+     "start": "2026-12-05T17:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Super Lig"
     },
     {
      "id": "id1100015674295772",
@@ -4350,6 +4278,195 @@
      "p1": "Basket Zaragoza 2002",
      "p2": "CB Breogan",
      "start": "2026-12-05T20:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100013277258502",
+     "sportId": "11",
+     "p1": "Detroit Pistons",
+     "p2": "Boston Celtics",
+     "start": "2026-12-06T00:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013277258504",
+     "sportId": "11",
+     "p1": "Portland Trail Blazers",
+     "p2": "Memphis Grizzlies",
+     "start": "2026-12-06T03:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100026273432194",
+     "sportId": "11",
+     "p1": "Napoli Basket",
+     "p2": "Scaligera Basket Verona",
+     "start": "2026-12-06T11:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100026473713628",
+     "sportId": "11",
+     "p1": "Basquet Manresa",
+     "p2": "CB Coruna",
+     "start": "2026-12-06T11:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100026473713630",
+     "sportId": "11",
+     "p1": "Basquet Girona",
+     "p2": "FC Barcelona",
+     "start": "2026-12-06T11:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100026473713632",
+     "sportId": "11",
+     "p1": "Real Madrid",
+     "p2": "BC Andorra",
+     "start": "2026-12-06T11:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100022773451902",
+     "sportId": "11",
+     "p1": "Mitteldeutscher BC",
+     "p2": "Alba Berlin",
+     "start": "2026-12-06T14:00:00.000Z",
+     "sport": "Basketball",
+     "league": "BBL"
+    },
+    {
+     "id": "id1100022773451904",
+     "sportId": "11",
+     "p1": "Baskets Oldenburg",
+     "p2": "Gladiators Trier",
+     "start": "2026-12-06T14:00:00.000Z",
+     "sport": "Basketball",
+     "league": "BBL"
+    },
+    {
+     "id": "id1100022773451906",
+     "sportId": "11",
+     "p1": "Phoenix Hagen",
+     "p2": "Medipolis SC Jena",
+     "start": "2026-12-06T14:00:00.000Z",
+     "sport": "Basketball",
+     "league": "BBL"
+    },
+    {
+     "id": "id1100026273432198",
+     "sportId": "11",
+     "p1": "Pallacanestro Cantu",
+     "p2": "Pallacanestro Varese",
+     "start": "2026-12-06T15:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100015674295782",
+     "sportId": "11",
+     "p1": "SIG Strasbourg",
+     "p2": "ASVEL Lyon-Villeurbanne",
+     "start": "2026-12-06T15:30:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite"
+    },
+    {
+     "id": "id1100022773451908",
+     "sportId": "11",
+     "p1": "Basketball Lowen Braunschweig",
+     "p2": "Skyliners Frankfurt",
+     "start": "2026-12-06T15:30:00.000Z",
+     "sport": "Basketball",
+     "league": "BBL"
+    },
+    {
+     "id": "id1100026273432196",
+     "sportId": "11",
+     "p1": "Pallacanestro Reggiana",
+     "p2": "Maxima Roma",
+     "start": "2026-12-06T16:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100026473713634",
+     "sportId": "11",
+     "p1": "CB San Pablo Burgos",
+     "p2": "Club Joventut Badalona",
+     "start": "2026-12-06T16:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100026273432188",
+     "sportId": "11",
+     "p1": "Olimpia Milano",
+     "p2": "Basket Scafati 1969",
+     "start": "2026-12-06T16:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100022773451910",
+     "sportId": "11",
+     "p1": "Bayern Munich",
+     "p2": "Baskets Bonn",
+     "start": "2026-12-06T17:00:00.000Z",
+     "sport": "Basketball",
+     "league": "BBL"
+    },
+    {
+     "id": "id1100026273432186",
+     "sportId": "11",
+     "p1": "BC Roma Spqr",
+     "p2": "Aquila Basket Trento",
+     "start": "2026-12-06T17:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100026473713636",
+     "sportId": "11",
+     "p1": "Baskonia Vitoria-Gasteiz",
+     "p2": "UCAM Murcia",
+     "start": "2026-12-06T17:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100015674295780",
+     "sportId": "11",
+     "p1": "Elan Bearnais Pau-Lacq-Orthez",
+     "p2": "Paris Basketball",
+     "start": "2026-12-06T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite"
+    },
+    {
+     "id": "id1100026273432200",
+     "sportId": "11",
+     "p1": "APU Udine",
+     "p2": "Pallacanestro Trieste 2004",
+     "start": "2026-12-06T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Serie A"
+    },
+    {
+     "id": "id1100026473713638",
+     "sportId": "11",
+     "p1": "CB Malaga",
+     "p2": "Valencia Basket",
+     "start": "2026-12-06T18:00:00.000Z",
      "sport": "Basketball",
      "league": "Liga ACB"
     }
@@ -5325,133 +5442,25 @@
    ]
   },
   "23": {
-   "fetched": "2026-12-03T15:01:28.782345+00:00",
+   "fetched": "2026-12-04T04:01:24.908404+00:00",
    "items": [
     {
-     "id": "id2300058776252452",
+     "id": "id2300060374512728",
      "sportId": "23",
-     "p1": "Galatasaray Istanbul",
-     "p2": "VfB Suhl Thuringia",
-     "start": "2026-12-03T16:00:00.000Z",
+     "p1": "Aris Thessaloniki",
+     "p2": "AOP Kifisias",
+     "start": "2026-12-04T15:00:00.000Z",
      "sport": "Volleyball",
-     "league": "CEV Champions League, Women"
+     "league": "Volley League"
     },
     {
-     "id": "id2300083172765018",
+     "id": "id2300083373951292",
      "sportId": "23",
-     "p1": "AZS Olsztyn",
-     "p2": "MKS Slepsk Suwalki",
-     "start": "2026-12-03T16:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "Liga Siatkowki"
-    },
-    {
-     "id": "id2300058775554684",
-     "sportId": "23",
-     "p1": "Cso Voluntari 2005",
-     "p2": "Budowlani Lodz",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Champions League, Women"
-    },
-    {
-     "id": "id2300080772917846",
-     "sportId": "23",
-     "p1": "Bekescsabai RSE",
-     "p2": "TJ Sokol Frydek Mistek",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Cup, Women"
-    },
-    {
-     "id": "id2300080772917848",
-     "sportId": "23",
-     "p1": "Bks Bielsko-Biala",
-     "p2": "Puijo Wolley",
-     "start": "2026-12-03T17:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Cup, Women"
-    },
-    {
-     "id": "id2300058775554536",
-     "sportId": "23",
-     "p1": "OK Tent Obrenovac",
-     "p2": "Pallavolo Scandicci",
-     "start": "2026-12-03T18:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Champions League, Women"
-    },
-    {
-     "id": "id2300080772917852",
-     "sportId": "23",
-     "p1": "MTV Stuttgart",
-     "p2": "KNRC",
-     "start": "2026-12-03T18:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Cup, Women"
-    },
-    {
-     "id": "id2300058775554440",
-     "sportId": "23",
-     "p1": "Levallois Paris Saint-Cloud - Les Mariannes 92",
-     "p2": "Fenerbahce Istanbul",
-     "start": "2026-12-03T19:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "CEV Champions League, Women"
-    },
-    {
-     "id": "id2300083373951290",
-     "sportId": "23",
-     "p1": "Stade Poitevin Poitiers",
-     "p2": "Royan Atlantique Volleyball",
-     "start": "2026-12-03T19:00:00.000Z",
+     "p1": "AS Cannes Volley-Ball",
+     "p2": "Tourcoing Lille Metropole",
+     "start": "2026-12-04T19:00:00.000Z",
      "sport": "Volleyball",
      "league": "Ligue A"
-    },
-    {
-     "id": "id2300083373951300",
-     "sportId": "23",
-     "p1": "Paris Volley",
-     "p2": "Tours Volley-Ball",
-     "start": "2026-12-03T19:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "Ligue A"
-    },
-    {
-     "id": "id2300117372775316",
-     "sportId": "23",
-     "p1": "KS Palac Bydgoszcz",
-     "p2": "Radomka Radom",
-     "start": "2026-12-03T19:30:00.000Z",
-     "sport": "Volleyball",
-     "league": "Liga Siatkowki, Women"
-    },
-    {
-     "id": "id2300051774019334",
-     "sportId": "23",
-     "p1": "Gas Sales Piacenza",
-     "p2": "VV Monza",
-     "start": "2026-12-03T19:45:00.000Z",
-     "sport": "Volleyball",
-     "league": "SuperLega"
-    },
-    {
-     "id": "id2300146875360824",
-     "sportId": "23",
-     "p1": "Sesc RJ Flamengo",
-     "p2": "EC Pinheiros",
-     "start": "2026-12-03T21:30:00.000Z",
-     "sport": "Volleyball",
-     "league": "Superliga, Women"
-    },
-    {
-     "id": "id2300145275360686",
-     "sportId": "23",
-     "p1": "Montes Claros",
-     "p2": "Volei Guarulhos",
-     "start": "2026-12-04T00:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "Superliga"
     },
     {
      "id": "id2300083373951294",
@@ -5499,6 +5508,15 @@
      "league": "Liga Siatkowki, Women"
     },
     {
+     "id": "id2300060374512730",
+     "sportId": "23",
+     "p1": "AO Floisvos",
+     "p2": "PAOK Thessaloniki",
+     "start": "2026-12-05T15:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "Volley League"
+    },
+    {
      "id": "id2300117372775314",
      "sportId": "23",
      "p1": "Uni Opole",
@@ -5524,6 +5542,15 @@
      "start": "2026-12-05T21:30:00.000Z",
      "sport": "Volleyball",
      "league": "Superliga, Women"
+    },
+    {
+     "id": "id2300117372775318",
+     "sportId": "23",
+     "p1": "Volley Wroclaw",
+     "p2": "KS Rzeszow",
+     "start": "2026-12-06T17:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "Liga Siatkowki, Women"
     }
    ]
   }
@@ -5532,6 +5559,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 67
+  "2026-12": 70
  }
 }
