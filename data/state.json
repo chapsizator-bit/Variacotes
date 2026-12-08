@@ -3919,35 +3919,8 @@
    ]
   },
   "11": {
-   "fetched": "2026-12-07T20:01:23.592589+00:00",
+   "fetched": "2026-12-08T08:01:26.823309+00:00",
    "items": [
-    {
-     "id": "id1100013277265454",
-     "sportId": "11",
-     "p1": "Indiana Pacers",
-     "p2": "Miami Heat",
-     "start": "2026-12-08T00:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
-    {
-     "id": "id1100013277265456",
-     "sportId": "11",
-     "p1": "Toronto Raptors",
-     "p2": "Charlotte Hornets",
-     "start": "2026-12-08T00:30:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
-    {
-     "id": "id1100013277265458",
-     "sportId": "11",
-     "p1": "Chicago Bulls",
-     "p2": "Brooklyn Nets",
-     "start": "2026-12-08T01:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
     {
      "id": "id1100026473713640",
      "sportId": "11",
@@ -4102,6 +4075,78 @@
      "league": "Eurocup"
     },
     {
+     "id": "id1100118973062928",
+     "sportId": "11",
+     "p1": "Ada Blois Basket 41",
+     "p2": "Basket Le Havre",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062930",
+     "sportId": "11",
+     "p1": "Caen Basket Calvados",
+     "p2": "Hermine Nantes Basket",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062932",
+     "sportId": "11",
+     "p1": "Hyeres Toulon",
+     "p2": "ALM Evreux Basket",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062936",
+     "sportId": "11",
+     "p1": "Orleans Loiret Basket",
+     "p2": "Asc Denain Voltaire Ph",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062938",
+     "sportId": "11",
+     "p1": "Poitiers Basket 86",
+     "p2": "Alliance Sport Alsace",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062940",
+     "sportId": "11",
+     "p1": "Beliers de Kemper - UJAP 1984",
+     "p2": "Rouen Metropole Basket",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118974345694",
+     "sportId": "11",
+     "p1": "Aix Maurienne Savoie Basket",
+     "p2": "JA Vichy-Clermont",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118974835040",
+     "sportId": "11",
+     "p1": "Fos Provence Basket",
+     "p2": "Stade Rochelais Basket",
+     "start": "2026-12-08T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
      "id": "id1101405173110674",
      "sportId": "11",
      "p1": "Igokea Aleksandrovac",
@@ -4109,6 +4154,24 @@
      "start": "2026-12-08T19:00:00.000Z",
      "sport": "Basketball",
      "league": "FIBA Champions League"
+    },
+    {
+     "id": "id1100118973062926",
+     "sportId": "11",
+     "p1": "Antibes Sharks",
+     "p2": "Champagne Basketball",
+     "start": "2026-12-08T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
+    },
+    {
+     "id": "id1100118973062942",
+     "sportId": "11",
+     "p1": "Saint-Chamond",
+     "p2": "Levallois Basketball",
+     "start": "2026-12-08T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "LNB Elite 2"
     },
     {
      "id": "id1100014172902320",
@@ -4244,6 +4307,69 @@
      "start": "2026-12-09T19:30:00.000Z",
      "sport": "Basketball",
      "league": "Eurocup"
+    },
+    {
+     "id": "id1100152472016928",
+     "sportId": "11",
+     "p1": "Illawarra Hawks",
+     "p2": "Tasmania Jackjumpers",
+     "start": "2026-12-10T08:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBL"
+    },
+    {
+     "id": "id1100013873263238",
+     "sportId": "11",
+     "p1": "Fenerbahce Istanbul",
+     "p2": "Anadolu Efes SK",
+     "start": "2026-12-10T17:45:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
+    },
+    {
+     "id": "id1100013873263242",
+     "sportId": "11",
+     "p1": "BC Zalgiris Kaunas",
+     "p2": "Baskonia Vitoria-Gasteiz",
+     "start": "2026-12-10T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
+    },
+    {
+     "id": "id1100013873263240",
+     "sportId": "11",
+     "p1": "Hapoel Tel-Aviv",
+     "p2": "ASVEL Lyon-Villeurbanne",
+     "start": "2026-12-10T18:45:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
+    },
+    {
+     "id": "id1100013873263252",
+     "sportId": "11",
+     "p1": "Valencia Basket",
+     "p2": "KK Crvena zvezda Belgrade",
+     "start": "2026-12-10T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
+    },
+    {
+     "id": "id1100013874158086",
+     "sportId": "11",
+     "p1": "Olimpia Milano",
+     "p2": "Bayern Munich",
+     "start": "2026-12-10T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
+    },
+    {
+     "id": "id1100013873263246",
+     "sportId": "11",
+     "p1": "Paris Basketball",
+     "p2": "Real Madrid",
+     "start": "2026-12-10T19:45:00.000Z",
+     "sport": "Basketball",
+     "league": "Euroleague"
     }
    ]
   },
@@ -5496,26 +5622,8 @@
    ]
   },
   "23": {
-   "fetched": "2026-12-07T20:01:23.592589+00:00",
+   "fetched": "2026-12-08T08:01:26.823309+00:00",
    "items": [
-    {
-     "id": "id2300145275360692",
-     "sportId": "23",
-     "p1": "Sada Cruzeiro",
-     "p2": "Praia Clube",
-     "start": "2026-12-07T21:30:00.000Z",
-     "sport": "Volleyball",
-     "league": "Superliga"
-    },
-    {
-     "id": "id2300145275360694",
-     "sportId": "23",
-     "p1": "Minas",
-     "p2": "Volei Renata",
-     "start": "2026-12-08T00:00:00.000Z",
-     "sport": "Volleyball",
-     "league": "Superliga"
-    },
     {
      "id": "id2300096976965280",
      "sportId": "23",
@@ -5524,6 +5632,24 @@
      "start": "2026-12-08T11:00:00.000Z",
      "sport": "Volleyball",
      "league": "Sultanlar Ligi, Women"
+    },
+    {
+     "id": "id2300086075182180",
+     "sportId": "23",
+     "p1": "NEC Red Rockets",
+     "p2": "Eczacibasi Istanbul",
+     "start": "2026-12-08T13:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "FIVB Club World Championship Women"
+    },
+    {
+     "id": "id2300086075182254",
+     "sportId": "23",
+     "p1": "Vakifbank SK",
+     "p2": "VC Zhetysu",
+     "start": "2026-12-08T16:30:00.000Z",
+     "sport": "Volleyball",
+     "league": "FIVB Club World Championship Women"
     },
     {
      "id": "id2300051773076886",
@@ -5600,7 +5726,7 @@
     {
      "id": "id2300058676807156",
      "sportId": "23",
-     "p1": "Volley Civitanova",
+     "p1": "Volley Lube",
      "p2": "Trentino Volley",
      "start": "2026-12-08T19:30:00.000Z",
      "sport": "Volleyball",
@@ -5625,6 +5751,42 @@
      "league": "Superliga"
     },
     {
+     "id": "id2300146875360838",
+     "sportId": "23",
+     "p1": "Mackenzie EC MG",
+     "p2": "EC Pinheiros",
+     "start": "2026-12-08T21:30:00.000Z",
+     "sport": "Volleyball",
+     "league": "Superliga, Women"
+    },
+    {
+     "id": "id2300086075182182",
+     "sportId": "23",
+     "p1": "Osasco VC",
+     "p2": "Alianza Lima",
+     "start": "2026-12-08T23:30:00.000Z",
+     "sport": "Volleyball",
+     "league": "FIVB Club World Championship Women"
+    },
+    {
+     "id": "id2300146875360840",
+     "sportId": "23",
+     "p1": "Minas",
+     "p2": "Sesc RJ Flamengo",
+     "start": "2026-12-09T00:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "Superliga, Women"
+    },
+    {
+     "id": "id2300121976999736",
+     "sportId": "23",
+     "p1": "Zirinios Aon",
+     "p2": "Olympiacos Piraeus",
+     "start": "2026-12-09T16:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "A1, Women"
+    },
+    {
      "id": "id2300050172524752",
      "sportId": "23",
      "p1": "SV Warnemünde",
@@ -5632,6 +5794,24 @@
      "start": "2026-12-09T18:00:00.000Z",
      "sport": "Volleyball",
      "league": "1st Bundesliga"
+    },
+    {
+     "id": "id2300146875360842",
+     "sportId": "23",
+     "p1": "Brasilia Volei",
+     "p2": "Unilife Maringa",
+     "start": "2026-12-09T21:30:00.000Z",
+     "sport": "Volleyball",
+     "league": "Superliga, Women"
+    },
+    {
+     "id": "id2300146875360844",
+     "sportId": "23",
+     "p1": "Barueri VC",
+     "p2": "Fluminense RJ",
+     "start": "2026-12-10T00:00:00.000Z",
+     "sport": "Volleyball",
+     "league": "Superliga, Women"
     }
    ]
   }
@@ -5640,6 +5820,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 165
+  "2026-12": 167
  }
 }
