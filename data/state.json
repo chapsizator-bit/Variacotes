@@ -4455,133 +4455,16 @@
    ]
   },
   "12": {
-   "fetched": "2026-12-09T04:01:20.216030+00:00",
+   "fetched": "2026-12-09T16:01:29.685405+00:00",
    "items": [
-    {
-     "id": "id1205292077528908",
-     "sportId": "12",
-     "p1": "Perin R / Potenza L",
-     "p2": "Perego G / Rahmani K",
-     "start": "2026-12-09T11:10:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Monastir 3, Tunisia Men Doubles"
-    },
-    {
-     "id": "id1205292077528912",
-     "sportId": "12",
-     "p1": "Bennani K / Ouakaa A",
-     "p2": "Nortey I / Sahtali T",
-     "start": "2026-12-09T11:30:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Monastir 3, Tunisia Men Doubles"
-    },
-    {
-     "id": "id1205283277529030",
-     "sportId": "12",
-     "p1": "Shepp A / Slavic N",
-     "p2": "Alkaya M / Ozdemir S M",
-     "start": "2026-12-09T12:20:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
-    },
-    {
-     "id": "id1205292077528904",
-     "sportId": "12",
-     "p1": "Bertrand R / Lagutin P",
-     "p2": "Bar Biryukov P / Pankin S",
-     "start": "2026-12-09T12:20:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Monastir 3, Tunisia Men Doubles"
-    },
-    {
-     "id": "id1205398277528920",
-     "sportId": "12",
-     "p1": "Bily P / Krajcovic T",
-     "p2": "Molchanov D / Pokorny L",
-     "start": "2026-12-09T12:20:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Trnava 2, Slovakia Men Doubles"
-    },
-    {
-     "id": "id1201475477611222",
-     "sportId": "12",
-     "p1": "Kouame, Moise",
-     "p2": "Basile, Pierluigi",
-     "start": "2026-12-09T13:00:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
-    {
-     "id": "id1205283277529026",
-     "sportId": "12",
-     "p1": "Heck H / Miyoshi K",
-     "p2": "Holmgren A / Ingildsen J",
-     "start": "2026-12-09T13:30:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
-    },
-    {
-     "id": "id1205398277528924",
-     "sportId": "12",
-     "p1": "Borisiouk M / Sanchez Martinez B",
-     "p2": "Barry C / Summers M",
-     "start": "2026-12-09T13:30:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Trnava 2, Slovakia Men Doubles"
-    },
     {
      "id": "id1205398277528934",
      "sportId": "12",
      "p1": "Karol M / Vrbensky M",
      "p2": "Braynin A / Pecak S",
-     "start": "2026-12-09T13:30:00.000Z",
+     "start": "2026-12-09T16:30:00.000Z",
      "sport": "Tennis",
      "league": "ATP Challenger Trnava 2, Slovakia Men Doubles"
-    },
-    {
-     "id": "id1200897777531166",
-     "sportId": "12",
-     "p1": "Barranco Cosano J / Merino A",
-     "p2": "Braga B / Braga V",
-     "start": "2026-12-09T14:10:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Rio de Janeiro, Brazil Men Doubles"
-    },
-    {
-     "id": "id1201475477610966",
-     "sportId": "12",
-     "p1": "Sakamoto, Rei",
-     "p2": "Kumstat, Jan",
-     "start": "2026-12-09T14:10:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
-    {
-     "id": "id1205398277528922",
-     "sportId": "12",
-     "p1": "Recek D / Siniakov D",
-     "p2": "Papa C / Vasa I",
-     "start": "2026-12-09T14:40:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Trnava 2, Slovakia Men Doubles"
-    },
-    {
-     "id": "id1205283277529020",
-     "sportId": "12",
-     "p1": "Hermans M / Hopper J",
-     "p2": "Gadamauri B / Geerts M",
-     "start": "2026-12-09T15:50:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
-    },
-    {
-     "id": "id1205283077531712",
-     "sportId": "12",
-     "p1": "Moller, Elmer",
-     "p2": "Wallin, Olle",
-     "start": "2026-12-09T16:00:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Singles"
     },
     {
      "id": "id1205283277529024",
@@ -4589,6 +4472,15 @@
      "p1": "Overbeck C E / Poulsen O B",
      "p2": "Gannon C / Marrero Curbelo I",
      "start": "2026-12-09T17:10:00.000Z",
+     "sport": "Tennis",
+     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
+    },
+    {
+     "id": "id1205283277529020",
+     "sportId": "12",
+     "p1": "Hermans M / Hopper J",
+     "p2": "Gadamauri B / Geerts M",
+     "start": "2026-12-09T17:45:00.000Z",
      "sport": "Tennis",
      "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
     },
@@ -4663,15 +4555,6 @@
      "start": "2026-12-09T20:10:00.000Z",
      "sport": "Tennis",
      "league": "ATP Challenger La Paz, Bolivia Men Doubles"
-    },
-    {
-     "id": "id1205292077528910",
-     "sportId": "12",
-     "p1": "Faucon R / Sharma A",
-     "p2": "Iannaccone F / Tabacco G",
-     "start": "2026-12-10T10:00:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Monastir 3, Tunisia Men Doubles"
     }
    ]
   },
@@ -5910,6 +5793,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 173
+  "2026-12": 174
  }
 }
