@@ -4329,26 +4329,8 @@
    ]
   },
   "12": {
-   "fetched": "2026-12-10T05:01:29.451881+00:00",
+   "fetched": "2026-12-10T17:01:39.190068+00:00",
    "items": [
-    {
-     "id": "id1201475477611054",
-     "sportId": "12",
-     "p1": "Sakamoto, Rei",
-     "p2": "Basile, Pierluigi",
-     "start": "2026-12-10T13:00:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
-    {
-     "id": "id1201475477613768",
-     "sportId": "12",
-     "p1": "Kouame, Moise",
-     "p2": "Kumstat, Jan",
-     "start": "2026-12-10T14:10:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
     {
      "id": "id1201475477611258",
      "sportId": "12",
@@ -4364,6 +4346,24 @@
      "p1": "Landaluce, Martin",
      "p2": "Blanch, Darwin",
      "start": "2026-12-10T19:40:00.000Z",
+     "sport": "Tennis",
+     "league": "Next Gen ATP Finals Men Singles"
+    },
+    {
+     "id": "id1201475477611220",
+     "sportId": "12",
+     "p1": "Kumstat, Jan",
+     "p2": "Basile, Pierluigi",
+     "start": "2026-12-11T13:00:00.000Z",
+     "sport": "Tennis",
+     "league": "Next Gen ATP Finals Men Singles"
+    },
+    {
+     "id": "id1201475477613622",
+     "sportId": "12",
+     "p1": "Kouame, Moise",
+     "p2": "Sakamoto, Rei",
+     "start": "2026-12-11T13:00:00.000Z",
      "sport": "Tennis",
      "league": "Next Gen ATP Finals Men Singles"
     }
@@ -5469,6 +5469,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 179
+  "2026-12": 180
  }
 }
