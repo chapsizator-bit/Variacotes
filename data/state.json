@@ -4131,106 +4131,43 @@
    ]
   },
   "12": {
-   "fetched": "2026-12-09T16:01:29.685405+00:00",
+   "fetched": "2026-12-10T05:01:29.451881+00:00",
    "items": [
     {
-     "id": "id1205398277528934",
+     "id": "id1201475477611054",
      "sportId": "12",
-     "p1": "Karol M / Vrbensky M",
-     "p2": "Braynin A / Pecak S",
-     "start": "2026-12-09T16:30:00.000Z",
+     "p1": "Sakamoto, Rei",
+     "p2": "Basile, Pierluigi",
+     "start": "2026-12-10T13:00:00.000Z",
      "sport": "Tennis",
-     "league": "ATP Challenger Trnava 2, Slovakia Men Doubles"
+     "league": "Next Gen ATP Finals Men Singles"
     },
     {
-     "id": "id1205283277529024",
+     "id": "id1201475477613768",
      "sportId": "12",
-     "p1": "Overbeck C E / Poulsen O B",
-     "p2": "Gannon C / Marrero Curbelo I",
-     "start": "2026-12-09T17:10:00.000Z",
+     "p1": "Kouame, Moise",
+     "p2": "Kumstat, Jan",
+     "start": "2026-12-10T14:10:00.000Z",
      "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
+     "league": "Next Gen ATP Finals Men Singles"
     },
     {
-     "id": "id1205283277529020",
-     "sportId": "12",
-     "p1": "Hermans M / Hopper J",
-     "p2": "Gadamauri B / Geerts M",
-     "start": "2026-12-09T17:45:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
-    },
-    {
-     "id": "id1205283277529032",
-     "sportId": "12",
-     "p1": "Duda F / Wehnelt K",
-     "p2": "Jorgensen S G / Weller C F B",
-     "start": "2026-12-09T18:20:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger Copenhagen, Denmark Men Doubles"
-    },
-    {
-     "id": "id1201475477611262",
+     "id": "id1201475477611258",
      "sportId": "12",
      "p1": "Cina, Federico",
-     "p2": "Blanch, Darwin",
-     "start": "2026-12-09T18:30:00.000Z",
+     "p2": "Schwaerzler, Joel",
+     "start": "2026-12-10T18:30:00.000Z",
      "sport": "Tennis",
      "league": "Next Gen ATP Finals Men Singles"
     },
     {
-     "id": "id1205291477531344",
-     "sportId": "12",
-     "p1": "Ficovich J P / Hernandez A",
-     "p2": "Covato M / Voelzke G",
-     "start": "2026-12-09T19:00:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger La Paz, Bolivia Men Doubles"
-    },
-    {
-     "id": "id1205291477531352",
-     "sportId": "12",
-     "p1": "Basel V / Fernandez B",
-     "p2": "Haita S H / Turcanu R D",
-     "start": "2026-12-09T19:00:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger La Paz, Bolivia Men Doubles"
-    },
-    {
-     "id": "id1205291477531354",
-     "sportId": "12",
-     "p1": "Dickerson R / Osorio J S",
-     "p2": "Alves M / Andrade Da Silva L",
-     "start": "2026-12-09T19:00:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger La Paz, Bolivia Men Doubles"
-    },
-    {
-     "id": "id1201475477611306",
+     "id": "id1201475477611286",
      "sportId": "12",
      "p1": "Landaluce, Martin",
-     "p2": "Schwaerzler, Joel",
-     "start": "2026-12-09T19:40:00.000Z",
+     "p2": "Blanch, Darwin",
+     "start": "2026-12-10T19:40:00.000Z",
      "sport": "Tennis",
      "league": "Next Gen ATP Finals Men Singles"
-    },
-    {
-     "id": "id1205291477531342",
-     "sportId": "12",
-     "p1": "de Dios F / Mouilleron Salvo M",
-     "p2": "Alvarez L C / Magadan A",
-     "start": "2026-12-09T20:10:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger La Paz, Bolivia Men Doubles"
-    },
-    {
-     "id": "id1205291477531346",
-     "sportId": "12",
-     "p1": "Matta A / Urrea A",
-     "p2": "Gomez J S / Perez B",
-     "start": "2026-12-09T20:10:00.000Z",
-     "sport": "Tennis",
-     "league": "ATP Challenger La Paz, Bolivia Men Doubles"
     }
    ]
   },
@@ -5316,6 +5253,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 176
+  "2026-12": 177
  }
 }
