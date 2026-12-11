@@ -4248,26 +4248,8 @@
    ]
   },
   "12": {
-   "fetched": "2026-12-10T17:01:39.190068+00:00",
+   "fetched": "2026-12-11T06:01:28.026588+00:00",
    "items": [
-    {
-     "id": "id1201475477611258",
-     "sportId": "12",
-     "p1": "Cina, Federico",
-     "p2": "Schwaerzler, Joel",
-     "start": "2026-12-10T18:30:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
-    {
-     "id": "id1201475477611286",
-     "sportId": "12",
-     "p1": "Landaluce, Martin",
-     "p2": "Blanch, Darwin",
-     "start": "2026-12-10T19:40:00.000Z",
-     "sport": "Tennis",
-     "league": "Next Gen ATP Finals Men Singles"
-    },
     {
      "id": "id1201475477611220",
      "sportId": "12",
@@ -4282,7 +4264,25 @@
      "sportId": "12",
      "p1": "Kouame, Moise",
      "p2": "Sakamoto, Rei",
-     "start": "2026-12-11T13:00:00.000Z",
+     "start": "2026-12-11T14:10:00.000Z",
+     "sport": "Tennis",
+     "league": "Next Gen ATP Finals Men Singles"
+    },
+    {
+     "id": "id1201475477611276",
+     "sportId": "12",
+     "p1": "Landaluce, Martin",
+     "p2": "Cina, Federico",
+     "start": "2026-12-11T18:30:00.000Z",
+     "sport": "Tennis",
+     "league": "Next Gen ATP Finals Men Singles"
+    },
+    {
+     "id": "id1201475477611288",
+     "sportId": "12",
+     "p1": "Blanch, Darwin",
+     "p2": "Schwaerzler, Joel",
+     "start": "2026-12-11T19:40:00.000Z",
      "sport": "Tennis",
      "league": "Next Gen ATP Finals Men Singles"
     }
@@ -5352,6 +5352,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 182
+  "2026-12": 183
  }
 }
