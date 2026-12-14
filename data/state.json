@@ -3919,14 +3919,41 @@
    ]
   },
   "11": {
-   "fetched": "2026-12-14T01:58:57.073183+00:00",
+   "fetched": "2026-12-14T14:01:34.489742+00:00",
    "items": [
     {
-     "id": "id1100013273719882",
+     "id": "id1100013273719884",
      "sportId": "11",
-     "p1": "Sacramento Kings",
-     "p2": "New Orleans Pelicans",
-     "start": "2026-12-14T02:00:00.000Z",
+     "p1": "Charlotte Hornets",
+     "p2": "Toronto Raptors",
+     "start": "2026-12-15T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719886",
+     "sportId": "11",
+     "p1": "Detroit Pistons",
+     "p2": "Brooklyn Nets",
+     "start": "2026-12-15T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719888",
+     "sportId": "11",
+     "p1": "Orlando Magic",
+     "p2": "Philadelphia 76ers",
+     "start": "2026-12-15T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719894",
+     "sportId": "11",
+     "p1": "Dallas Mavericks",
+     "p2": "Milwaukee Bucks",
+     "start": "2026-12-15T01:00:00.000Z",
      "sport": "Basketball",
      "league": "NBA"
     },
@@ -3936,6 +3963,42 @@
      "p1": "Memphis Grizzlies",
      "p2": "Golden State Warriors",
      "start": "2026-12-15T01:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719900",
+     "sportId": "11",
+     "p1": "Houston Rockets",
+     "p2": "New York Knicks",
+     "start": "2026-12-15T01:30:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719902",
+     "sportId": "11",
+     "p1": "Phoenix Suns",
+     "p2": "Atlanta Hawks",
+     "start": "2026-12-15T02:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719904",
+     "sportId": "11",
+     "p1": "Utah Jazz",
+     "p2": "Minnesota Timberwolves",
+     "start": "2026-12-15T02:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273719906",
+     "sportId": "11",
+     "p1": "Los Angeles Lakers",
+     "p2": "New Orleans Pelicans",
+     "start": "2026-12-15T03:00:00.000Z",
      "sport": "Basketball",
      "league": "NBA"
     },
@@ -3958,6 +4021,60 @@
      "league": "Euroleague"
     },
     {
+     "id": "id1101405175208524",
+     "sportId": "11",
+     "p1": "Salon Vilpas Vikings",
+     "p2": "BC AEK Athens",
+     "start": "2026-12-15T17:30:00.000Z",
+     "sport": "Basketball",
+     "league": "FIBA Champions League"
+    },
+    {
+     "id": "id1100014172902126",
+     "sportId": "11",
+     "p1": "Derthona Basket",
+     "p2": "BC Aris Thessaloniki",
+     "start": "2026-12-15T18:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902334",
+     "sportId": "11",
+     "p1": "Skyliners Frankfurt",
+     "p2": "London Lions",
+     "start": "2026-12-15T18:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1103632172319294",
+     "sportId": "11",
+     "p1": "Donar Groningen",
+     "p2": "Kangoeroes Basket Mechelen",
+     "start": "2026-12-15T18:30:00.000Z",
+     "sport": "Basketball",
+     "league": "BNXT League"
+    },
+    {
+     "id": "id1100014172902124",
+     "sportId": "11",
+     "p1": "Rostock Seawolves",
+     "p2": "Le Mans Sarthe Basket",
+     "start": "2026-12-15T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902490",
+     "sportId": "11",
+     "p1": "Napoli Basket",
+     "p2": "Slask Wroclaw",
+     "start": "2026-12-15T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
      "id": "id1100013873263258",
      "sportId": "11",
      "p1": "Fenerbahce Istanbul",
@@ -3967,6 +4084,24 @@
      "league": "Euroleague"
     },
     {
+     "id": "id1100014172902606",
+     "sportId": "11",
+     "p1": "Basquet Manresa",
+     "p2": "Bahcesehir Koleji",
+     "start": "2026-12-15T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902330",
+     "sportId": "11",
+     "p1": "Turk Telekom",
+     "p2": "Reyer Venezia",
+     "start": "2026-12-16T16:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
      "id": "id1100013873263270",
      "sportId": "11",
      "p1": "Besiktas JK",
@@ -3974,6 +4109,78 @@
      "start": "2026-12-16T17:00:00.000Z",
      "sport": "Basketball",
      "league": "Euroleague"
+    },
+    {
+     "id": "id1100014172902332",
+     "sportId": "11",
+     "p1": "FC Universitatea Cluj",
+     "p2": "BC Siauliai",
+     "start": "2026-12-16T17:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902122",
+     "sportId": "11",
+     "p1": "KK Cedevita Olimpija Ljubljana",
+     "p2": "Rigas Zelli",
+     "start": "2026-12-16T17:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902492",
+     "sportId": "11",
+     "p1": "Buducnost Podgorica",
+     "p2": "Tofas SK Bursa",
+     "start": "2026-12-16T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902496",
+     "sportId": "11",
+     "p1": "Niners Chemnitz",
+     "p2": "Aquila Basket Trento",
+     "start": "2026-12-16T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902602",
+     "sportId": "11",
+     "p1": "PAOK BC",
+     "p2": "BC Lietkabelis Panevezys",
+     "start": "2026-12-16T18:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902494",
+     "sportId": "11",
+     "p1": "JL Bourg Basket",
+     "p2": "BC Neptunas Klaipeda",
+     "start": "2026-12-16T18:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014174290222",
+     "sportId": "11",
+     "p1": "KK Bosna Royal Sarajevo",
+     "p2": "Ulm Basketball",
+     "start": "2026-12-16T18:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
+    },
+    {
+     "id": "id1100014172902120",
+     "sportId": "11",
+     "p1": "Hapoel Jerusalem",
+     "p2": "CB San Pablo Burgos",
+     "start": "2026-12-16T19:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
     },
     {
      "id": "id1100013873263272",
@@ -3992,6 +4199,15 @@
      "start": "2026-12-16T19:30:00.000Z",
      "sport": "Basketball",
      "league": "Euroleague"
+    },
+    {
+     "id": "id1100014172902328",
+     "sportId": "11",
+     "p1": "Maxima Roma",
+     "p2": "CB 1939 Canarias",
+     "start": "2026-12-16T19:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Eurocup"
     }
    ]
   },
@@ -4911,7 +5127,7 @@
    ]
   },
   "23": {
-   "fetched": "2026-12-14T01:58:57.073183+00:00",
+   "fetched": "2026-12-14T14:01:34.489742+00:00",
    "items": [
     {
      "id": "id2300117372775328",
@@ -4983,6 +5199,6 @@
  "billable": {
   "2026-10": 164,
   "2026-11": 195,
-  "2026-12": 216
+  "2026-12": 219
  }
 }
