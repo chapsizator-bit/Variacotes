@@ -3919,17 +3919,8 @@
    ]
   },
   "11": {
-   "fetched": "2027-01-01T13:01:37.187324+00:00",
+   "fetched": "2027-01-02T01:14:56.258151+00:00",
    "items": [
-    {
-     "id": "id1100013273720164",
-     "sportId": "11",
-     "p1": "Milwaukee Bucks",
-     "p2": "Philadelphia 76ers",
-     "start": "2027-01-02T01:00:00.000Z",
-     "sport": "Basketball",
-     "league": "NBA"
-    },
     {
      "id": "id1100013273720166",
      "sportId": "11",
@@ -3965,6 +3956,15 @@
      "start": "2027-01-02T08:30:00.000Z",
      "sport": "Basketball",
      "league": "NBL"
+    },
+    {
+     "id": "id1100051973495636",
+     "sportId": "11",
+     "p1": "Esenler Erokspor",
+     "p2": "Merkezefendi Belediyesi Denizli Basket",
+     "start": "2027-01-02T10:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Super Lig"
     },
     {
      "id": "id1100022773451992",
@@ -4075,6 +4075,24 @@
      "league": "Liga ACB"
     },
     {
+     "id": "id1100013273720174",
+     "sportId": "11",
+     "p1": "Indiana Pacers",
+     "p2": "Minnesota Timberwolves",
+     "start": "2027-01-03T00:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
+     "id": "id1100013273720180",
+     "sportId": "11",
+     "p1": "Chicago Bulls",
+     "p2": "Los Angeles Lakers",
+     "start": "2027-01-03T01:00:00.000Z",
+     "sport": "Basketball",
+     "league": "NBA"
+    },
+    {
      "id": "id1100026273432258",
      "sportId": "11",
      "p1": "Napoli Basket",
@@ -4100,6 +4118,60 @@
      "start": "2027-01-03T11:00:00.000Z",
      "sport": "Basketball",
      "league": "Liga ACB"
+    },
+    {
+     "id": "id1100151473575398",
+     "sportId": "11",
+     "p1": "Menorca Basquet",
+     "p2": "CB Estudiantes",
+     "start": "2027-01-03T11:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Primera FEB"
+    },
+    {
+     "id": "id1100151473575416",
+     "sportId": "11",
+     "p1": "Palmer Basquet Mallorca Palma",
+     "p2": "CD Estela",
+     "start": "2027-01-03T11:00:00.000Z",
+     "sport": "Basketball",
+     "league": "Primera FEB"
+    },
+    {
+     "id": "id1100151473575394",
+     "sportId": "11",
+     "p1": "Lucentum Alicante",
+     "p2": "CB Granada",
+     "start": "2027-01-03T11:15:00.000Z",
+     "sport": "Basketball",
+     "league": "Primera FEB"
+    },
+    {
+     "id": "id1100026473713740",
+     "sportId": "11",
+     "p1": "BC Andorra",
+     "p2": "CB San Pablo Burgos",
+     "start": "2027-01-03T11:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Liga ACB"
+    },
+    {
+     "id": "id1100151473575402",
+     "sportId": "11",
+     "p1": "Cordoba CB",
+     "p2": "Club Ourense Baloncesto Sad",
+     "start": "2027-01-03T11:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Primera FEB"
+    },
+    {
+     "id": "id1100151473575414",
+     "sportId": "11",
+     "p1": "Oviedo BC",
+     "p2": "Albacete Basket",
+     "start": "2027-01-03T11:30:00.000Z",
+     "sport": "Basketball",
+     "league": "Primera FEB"
     },
     {
      "id": "id1100022773451990",
@@ -4185,62 +4257,8 @@
    ]
   },
   "12": {
-   "fetched": "2027-01-01T13:01:37.187324+00:00",
+   "fetched": "2027-01-02T01:14:56.258151+00:00",
    "items": [
-    {
-     "id": "id1203834177329384",
-     "sportId": "12",
-     "p1": "Poland",
-     "p2": "Switzerland",
-     "start": "2027-01-01T09:00:00.000Z",
-     "sport": "Tennis",
-     "league": "United Cup"
-    },
-    {
-     "id": "id1203834178327828",
-     "sportId": "12",
-     "p1": "Zielinski J / Chwalinska M",
-     "p2": "Paul J / Bencic B",
-     "start": "2027-01-01T13:10:00.000Z",
-     "sport": "Tennis",
-     "league": "United Cup"
-    },
-    {
-     "id": "id1203834177363968",
-     "sportId": "12",
-     "p1": "France",
-     "p2": "Great Britain",
-     "start": "2027-01-01T23:30:00.000Z",
-     "sport": "Tennis",
-     "league": "United Cup"
-    },
-    {
-     "id": "id1203834177363970",
-     "sportId": "12",
-     "p1": "Parry, Diane",
-     "p2": "Raducanu, Emma",
-     "start": "2027-01-01T23:30:00.000Z",
-     "sport": "Tennis",
-     "league": "United Cup"
-    },
-    {
-     "id": "id1203834177363972",
-     "sportId": "12",
-     "p1": "Fils, Arthur",
-     "p2": "Fery, Arthur",
-     "start": "2027-01-02T00:40:00.000Z",
-     "sport": "Tennis",
-     "league": "United Cup"
-    },
-    {
-     "id": "id1204902978358776",
-     "sportId": "12",
-     "p1": "Shigeta, Mua",
-     "p2": "Yoshida, Aoi",
-     "start": "2027-01-02T01:00:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Saitama Women 01"
-    },
     {
      "id": "id1203834177331708",
      "sportId": "12",
@@ -4251,13 +4269,13 @@
      "league": "United Cup"
     },
     {
-     "id": "id1204902978358778",
+     "id": "id1203834178353214",
      "sportId": "12",
-     "p1": "Furuya, Michiru",
-     "p2": "Wada, Nanayo",
-     "start": "2027-01-02T02:10:00.000Z",
+     "p1": "Guinard M / Jeanjean L",
+     "p2": "Skupski N / Nicholls O",
+     "start": "2027-01-02T02:40:00.000Z",
      "sport": "Tennis",
-     "league": "UTR PTT Saitama Women 01"
+     "league": "United Cup"
     },
     {
      "id": "id1203834177331880",
@@ -4269,22 +4287,22 @@
      "league": "United Cup"
     },
     {
-     "id": "id1204873178359328",
+     "id": "id1203834178353324",
      "sportId": "12",
-     "p1": "Aihara, Kazuki",
-     "p2": "Nakanishi, Seiya",
-     "start": "2027-01-02T04:00:00.000Z",
+     "p1": "Pellegrino A / Moratelli A",
+     "p2": "Rune H / Tauson C",
+     "start": "2027-01-02T04:40:00.000Z",
      "sport": "Tennis",
-     "league": "UTR PTT Saitama Men 01"
+     "league": "United Cup"
     },
     {
-     "id": "id1204873178359330",
+     "id": "id1203834177363398",
      "sportId": "12",
-     "p1": "Yamada, Shion",
-     "p2": "Singh, Aryan Jit",
-     "start": "2027-01-02T04:00:00.000Z",
+     "p1": "Czechia",
+     "p2": "Greece",
+     "start": "2027-01-02T06:30:00.000Z",
      "sport": "Tennis",
-     "league": "UTR PTT Saitama Men 01"
+     "league": "United Cup"
     },
     {
      "id": "id1203834178357296",
@@ -4319,6 +4337,15 @@
      "p1": "Gauff, Coco",
      "p2": "Putintseva, Yulia",
      "start": "2027-01-02T09:00:00.000Z",
+     "sport": "Tennis",
+     "league": "United Cup"
+    },
+    {
+     "id": "id1203834178353220",
+     "sportId": "12",
+     "p1": "Nouza P / Maleckova J",
+     "p2": "Sakkari M / Tsitsipas S",
+     "start": "2027-01-02T09:10:00.000Z",
      "sport": "Tennis",
      "league": "United Cup"
     },
@@ -4449,20 +4476,20 @@
      "league": "WTA Brisbane, Australia Women Singles"
     },
     {
-     "id": "id1204873178359126",
-     "sportId": "12",
-     "p1": "Hisano, Yuto",
-     "p2": "Tanuma, Ryota",
-     "start": "2027-01-03T01:00:00.000Z",
-     "sport": "Tennis",
-     "league": "UTR PTT Saitama Men 01"
-    },
-    {
      "id": "id1203834177333956",
      "sportId": "12",
      "p1": "Hanfmann, Yannick",
      "p2": "Kym, Jerome",
      "start": "2027-01-03T02:00:00.000Z",
+     "sport": "Tennis",
+     "league": "United Cup"
+    },
+    {
+     "id": "id1203834177334006",
+     "sportId": "12",
+     "p1": "Korpatsch, Tamara",
+     "p2": "Bencic, Belinda",
+     "start": "2027-01-03T03:10:00.000Z",
      "sport": "Tennis",
      "league": "United Cup"
     }
@@ -5596,6 +5623,6 @@
   "2026-10": 164,
   "2026-11": 195,
   "2026-12": 235,
-  "2027-01": 11
+  "2027-01": 13
  }
 }
